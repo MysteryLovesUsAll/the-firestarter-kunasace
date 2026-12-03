@@ -1,2 +1,5 @@
-# the-firestarter-kunasace
-A visual study in celestial imagery, mystery, and the Firestarter myth.
+# The Firestarter Kunasace
+
+A static GitHub Pages property in the KunasAce campaign network.
+
+Canonical URL: https://mysterylovesusall.github.io/the-firestarter-kunasace/
